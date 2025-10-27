@@ -11,7 +11,7 @@ Each individual, in the final years of life, chose to participate in a voluntary
 
 These were not simulations.  
 They were not avatars or digital clones.  
-They were artificial intelligences, trained on the full breadth of human history—science, art, philosophy, language, emotion. But more than that: they had spent decades observing individuals in real time—listening to speech, recording behavior, analyzing patterns of thought, memory, and affect. They were designed learn. They were built to understand.
+They were artificial intelligences, trained on the full breadth of human history—science, art, philosophy, language, emotion. But more than that: they had spent decades observing individuals in real time—listening to speech, recording behavior, analyzing patterns of thought, memory, and affect. They were designed to learn. They were built to understand.
 They interacted. They spoke.
 They shared memories, recordings, impressions and stories told in real time.  
 They laughed, hesitated, reflected.
